@@ -271,7 +271,7 @@
 </div>
 
 
-<!-- END: Cards -->
+<!-- END: of the cards themselves -->
 
 
 
